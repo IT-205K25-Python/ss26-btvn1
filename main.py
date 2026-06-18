@@ -30,7 +30,6 @@ class Character:
 class Warrior(Character):
     def __init__(self, name, hp, attack_power, bonus_armor):
         super().__init__(name, hp, attack_power)
-        # Lỗi 1: Bỏ quên hàm super()
         self.bonus_armor = bonus_armor
 
     def get_total_power(self):
@@ -39,8 +38,6 @@ class Warrior(Character):
     def __gt__(self, other):
         return self.get_total_power() > other.get_total_power()
 
-# --- KỊCH BẢN MATCHMAKING LỖI ---
-# Tạo 2 đối tượng chiến binh
 w1 = Warrior("Arthur", 1000, 150, 50)  # Sức mạnh tổng: 200
 w2 = Warrior("Lancelot", 900, 180, 10) # Sức mạnh tổng: 190
 
